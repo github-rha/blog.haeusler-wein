@@ -46,4 +46,4 @@ Beide Sorten haben in gut zwei Wochen zehn Grad Oechsle zugelegt. Der Diolinoir 
 
 Eine zweite Peilung liefert der Kalender. Zwischen Blüte und Lese liegen als [Faustregel](https://glossary.wein.plus/100-days) 90 bis 100 Tage. Geblüht hat es dieses Jahr [in der ersten Juniwoche]({% post_url 2026-07-28-muttenz-oder-toskana %}), um den 5. Juni herum, und das ergibt ein Fenster vom 3. bis zum 13. September. Zucker und Kalender zeigen also in dieselbe Richtung.
 
-Dass der Zucker dieses Jahr so schnell steigt, hat uns [beim Netzspannen]({% post_url 2026-08-18-netz-ist-gespannt %}) bereits beschäftigt. Jetzt zählt jeder Tag doppelt: die Phenole brauchen ihn, die Säure verliert ihn. Noch zwei südlichere Tage, dann wird gelesen.
+Dass der Zucker dieses Jahr so schnell steigt, hat uns [beim Netzspannen]({% post_url 2026-08-18-netz-ist-gespannt %}) bereits beschäftigt. Jetzt zählt jeder Tag doppelt: die Phenole brauchen ihn, die Säure verliert ihn. [Noch zwei südlichere Tage](https://de.wikisource.org/wiki/Herbsttag), dann wird gelesen.
