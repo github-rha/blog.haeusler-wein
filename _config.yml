@@ -4,6 +4,13 @@ lang: de
 url: https://blog.haeusler-wein.ch
 permalink: pretty
 
+# Keep repo files off the public site
+exclude:
+  - README.md
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock
+
 plugins:
   - jekyll-sitemap
   - jekyll-feed
