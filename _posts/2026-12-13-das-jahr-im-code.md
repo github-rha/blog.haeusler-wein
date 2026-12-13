@@ -18,7 +18,7 @@ Mit der [Kellerverwaltung]({% post_url 2026-06-28-schritt-2-kellerverwaltung %})
 
 Eine Lücke ist uns erst im Gebrauch aufgefallen. In der Liste der möglichen Weinländer fehlten ursprünglich die Niederlande. Kein klassisches Weinland, aber eben eines, aus dem bei uns eine Flasche im Keller liegt.
 
-<img src="{{ '/assets/netherlands.jpeg' | relative_url }}" alt="Weinformular der Kellerverwaltungs-App mit Land Netherlands, Produzent Louwberg Maastricht, Apostelhoeve Pinot Gris 2025" width="300" style="display:block;margin:1.5rem auto">
+<img src="{{ '/assets/netherlands.jpeg' | relative_url }}" alt="Weinformular der Kellerverwaltungs-App mit Land Netherlands, Produzent Wijngaard de Apostelhoeve, Pinot Gris 2025" width="300" style="display:block;margin:1.5rem auto">
 
 *Inzwischen in der Liste: die Niederlande, mit einem Pinot Gris von der Apostelhoeve bei Maastricht.*
 
